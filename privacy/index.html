@@ -42,10 +42,10 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: July 19, 2026</p>
+<p class="updated">Last updated: July 20, 2026</p>
 
 <div class="highlight">
-    PICKR does not collect, store, or transmit any personal information. Your data stays on your device.
+    PICKR does not collect or store any personal information. Your card selections, merchant data, and preferences stay on your device. We never see your card numbers, UPI PIN, or payment details.
 </div>
 
 <h2>What PICKR Does</h2>
@@ -57,7 +57,7 @@
     <li>Credit card numbers, CVVs, or expiry dates</li>
     <li>UPI PINs or passwords</li>
     <li>Bank account details</li>
-    <li>Transaction amounts or payment history sent to any server</li>
+    <li>Transaction amounts, payment history, or payment outcomes</li>
     <li>Personal information (name, email, phone number)</li>
     <li>Device identifiers or advertising IDs</li>
     <li>Location data</li>
@@ -74,6 +74,15 @@
 <h2>Data Downloaded From Our Server</h2>
 <p>PICKR downloads a public list of credit card reward rules (reward rates, category bonuses, monthly caps) from our server. This is the same information available on any bank's website. No user-specific data is involved in this download — it is a one-way fetch of general card information.</p>
 
+<h2>Data Sent To Our Server</h2>
+<p>To improve payment recommendations for all users, PICKR may send anonymous merchant acceptance reports to our server. These reports contain only:</p>
+<ul>
+    <li><strong>Merchant identifier</strong> — the merchant's UPI VPA or name (e.g., "swiggy@upi")</li>
+    <li><strong>Card issuer name</strong> — the bank name only (e.g., "HDFC"), never the card number</li>
+    <li><strong>Whether the payment was accepted</strong> — a simple yes/no</li>
+</ul>
+<p>These reports do not include any personal information, transaction amounts, card numbers, or anything that identifies you. They are used solely to track which merchants accept credit card payments via UPI.</p>
+
 <h2>Camera Permission</h2>
 <p>PICKR requests camera access solely to scan UPI QR codes. The camera feed is processed on-device using Google ML Kit's barcode scanner. No images or camera data are stored, transmitted, or shared. You can deny camera permission and still use the app — you simply won't be able to scan QR codes.</p>
 
@@ -81,7 +90,10 @@
 <p>When you choose to make a payment, PICKR opens your selected UPI app (such as CRED, PhonePe, Google Pay, Paytm, or BHIM) with the merchant's payment details pre-filled. The actual payment is completed entirely within that UPI app. PICKR never handles, processes, or has access to the payment transaction itself.</p>
 
 <h2>Third-Party Services</h2>
-<p>PICKR does not integrate any third-party analytics, advertising, crash reporting, or tracking services. There are no ads in the app.</p>
+<p>PICKR does not use any advertising, user analytics, or crash reporting services. There are no ads in the app. The only third-party SDK included is:</p>
+<ul>
+    <li><strong>Google ML Kit (Barcode Scanning)</strong> — used on-device to read QR codes from your camera. ML Kit processes images locally and does not send your camera feed to any server. However, as part of Google Play Services, it may send basic diagnostic and usage telemetry to Google in accordance with <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. This telemetry does not include the content of scanned QR codes or any payment information.</li>
+</ul>
 
 <h2>Children's Privacy</h2>
 <p>PICKR is not directed at children under the age of 13. We do not knowingly collect information from children.</p>
